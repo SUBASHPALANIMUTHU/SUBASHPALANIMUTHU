@@ -2,7 +2,7 @@
 
 **Bioinformatics Developer | NGS & Multi-omics | Machine Learning | Web Apps & Data Visualization | Workflow Automation**
 
-I specialize in combining computational biology, data science, and web development—building tools that bridge advanced analytics with accessible, interactive interfaces. My work covers the full spectrum: from high-throughput data processing and analysis to reproducible pipeline engineering, interactive dashboards, and scientific visualization.
+I specialize in combining computational biology, data science, and web development-building tools that bridge advanced analytics with accessible, interactive interfaces. My work covers the full spectrum: from high-throughput data processing and analysis to reproducible pipeline engineering, interactive dashboards, and scientific visualization.
 
 ## 🚀 Core Expertise
 - **NGS Data Analysis & Interpretation**
